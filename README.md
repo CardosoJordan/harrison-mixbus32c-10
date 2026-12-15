@@ -71,3 +71,4 @@ No. The legacy 32-bit scanner was removed in 10.4.2. Use 64-bit VST3 or VST2 bui
 Harrison, Mixbus, Mixbus32C, and the Harrison 32C console model are trademarks of Harrison Audio, LLC. Windows is a trademark of Microsoft Corporation. VST is a trademark of Steinberg Media Technologies GmbH. Plugin and driver compatibility depends on the third-party vendors and the version you run.
 
 <!-- m:15f3b5133b -->
+
